@@ -1,10 +1,14 @@
-# Welcome to the TB-330FU wiki!
+# Welcome to the TB-330XU wiki!
 This is description of my actions how I got more useful and comfortable experience with my tablet
 ### My Stock parameters
 - Lenovo ZUI 17
 - Android 15
-- 4GB Ram and 128GB Storage
-- CPU: Helio G88
+- 4GB RAM and 128GB Storage
+- CPU: Helio G88 (as written on open-market description, Fastboot detects this as Helio P85/G85)
+- LTE Cellular Network exists
+### My PC environment to do this
+- Windows 11 25H2 on desktop
+- KDE neon User Edition on laptop
 ## Useful software
  - [mtkclient](https://github.com/bkerler/mtkclient)
  - [lkpathcer](https://github.com/R0rt1z2/lkpatcher)
