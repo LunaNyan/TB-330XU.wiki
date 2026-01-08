@@ -1,3 +1,5 @@
+## This only works on A14 or before. no method on A15 or above yet.
+
 # Magisk
  - Install `magisk.apk` from [Magisk releases](https://github.com/topjohnwu/Magisk/releases/latest)
  - Send boot_a.img and boot_b.img to the device
