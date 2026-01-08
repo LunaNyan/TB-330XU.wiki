@@ -3,4 +3,5 @@
  - bluetooth audio not works, but has solution to this
    - Go to `Settings → System → Treble → Audio Settings`, then turn off `Use System Wide BT HAL`
  - headphone jack not works
+ - Hall Sensor (Open cover to turn on screen) not works
  - (Recommended) to use Stylus pen, go to `Settings → System → Treble → Lenovo Settings`, then turn on `Enable Support Stylus Pen`
