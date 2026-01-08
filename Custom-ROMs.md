@@ -1,6 +1,7 @@
 # Custom ROM
  - [LineageOS GSI](https://github.com/MisterZtr/LineageOS_gsi/releases)
- - or any Treble GSIs you will use. A14 or above is recommended.
+ - or any Treble GSIs you will use. Since devices from A12 and Kernel 5.10 uses GKI from Google, preety much GSIs will work fine.
+ - A14 or above is recommended.
 
 # GSI
 There is [list](https://github.com/salivo/TB-330FU/wiki/GSI-Roms-I've-tried) of GSIs that I have tried,
