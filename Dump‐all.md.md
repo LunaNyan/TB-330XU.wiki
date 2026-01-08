@@ -1,0 +1,5 @@
+ - Enter to the [BROM mode](#brom-mode)
+ - Chouse in the `Read partition(s)` section and click at the `Select all partitions`.
+ - If you dont want to save your data you cant unselect `userdata` partiction.
+ - Click to the `Read partition(s)` button and choose folder where to save. (e.g. `D:\backup` or `/home/yourname/backup`)
+   - If you have NAS or large cloud storage, upload there to prevent data loss
