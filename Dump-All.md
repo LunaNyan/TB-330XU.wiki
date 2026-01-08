@@ -1,5 +1,8 @@
  - Enter to the [BROM mode](#brom-mode)
- - Chouse in the `Read partition(s)` section and click at the `Select all partitions`.
- - If you dont want to save your data you cant unselect `userdata` partiction.
+ - Choose in the `Read partition(s)` section and click at the `Select all partitions`.
+ - If you dont want to save your data, then you can **unselect `userdata` partition.**
  - Click to the `Read partition(s)` button and choose folder where to save. (e.g. `D:\backup` or `/home/yourname/backup`)
+   - This will take about 40 minutes as device only has USB 2.0 capability.
+     - If you selected `userdata` for dump, It will take around 6 ~ 8 hours.
    - If you have NAS or large cloud storage, upload there to prevent data loss
+   - dump files starting with `nv` has IMEI. keep this tight to preserve cellular features
